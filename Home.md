@@ -1,31 +1,31 @@
-🌟 Bienvenido a la Wiki de Microblogging
+🌟 ****Bienvenido a la Wiki de Microblogging****
 
 Este proyecto es una implementación simplificada de una red social tipo Twitter.
 
-🔍 ¿Qué funcionalidades ofrece?
+🔍 **¿Qué funcionalidades ofrece?**
 
-Publicar tweets.
+* Publicar tweets.
 
-Seguir a otros usuarios.
+* Seguir a otros usuarios.
 
-Visualizar un timeline de los usuarios seguidos.
+* Visualizar un timeline de los usuarios seguidos.
 
-🔧 Tecnologías principales
+🔧 **Tecnologías principales**
 
-C# con .NET 9
+* C# con .NET 9
 
-Clean Architecture
+* Clean Architecture
 
-Docker / Docker Compose
+* Docker / Docker Compose
 
-(Opcional) Redis, MongoDB, DynamoDB
+* (Opcional) Redis, MongoDB, DynamoDB
 
-📅 Páginas recomendadas:
+📅 **Páginas recomendadas:**
 
-[[Arquitectura General]]
+* [[Arquitectura General]]
 
-[[Endpoints REST]]
+* [[Endpoints REST]]
 
-[[Escalabilidad y Sugerencias]]
+* [[Escalabilidad y Sugerencias]]
 
-[[Guía de Desarrollo]]
+* [[Guía de Desarrollo]]
