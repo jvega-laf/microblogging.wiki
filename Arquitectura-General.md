@@ -1,17 +1,17 @@
-🏥 ****Arquitectura General****
+# 🏥 Arquitectura General
 
-**Estilo**
+## Estilo
 
 Basado en Clean Architecture con separación clara de responsabilidades.
 
-**Capas del sistema**
+### Capas del sistema
 * Domain: Entidades y reglas de negocio.
 * Application: Casos de uso y coordinación.
 * Infrastructure: Acceso a datos.
 * Api: Punto de entrada HTTP.
 * Otros: Validators, Contracts, Abstractions.
 
-**Frontend**
+### Frontend
 
 El frontend está implementado en Microblogging.Web y utiliza:
 
