@@ -19,3 +19,4 @@ El frontend está implementado en Microblogging.Web y utiliza:
 * JavaScript/TypeScript (configurado para ambos).
 * nginx + Docker para el despliegue.
 
+👉 [Ver detalle de la arquitectura en ARCHITECTURE.md](https://github.com/jvega-laf/microblogging/blob/main/ARCHITECTURE.md)
