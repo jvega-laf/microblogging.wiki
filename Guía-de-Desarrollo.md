@@ -1,12 +1,13 @@
-📚 # Guía de Desarrollo
 
-**Requisitos**
+# 📚 Guía de Desarrollo
+
+## Requisitos
 
 * .NET 9 SDK
 * Docker / Docker Compose
 * (Opcional) Node.js para el frontend
 
-**Primeros pasos**
+## Primeros pasos
 
 `# Clonar el repo`
 `git clone https://github.com/jvega-laf/microblogging.git`
@@ -21,12 +22,12 @@
 `npm install`
 `npm run dev`
 
-**Ejecutar tests**
+## Ejecutar tests
 
 `cd Microblogging.IntegrationTests`
 `dotnet test`
 
-**Ejecutar con Docker Compose**
+## Ejecutar con Docker Compose
 
 `docker-compose up --build`
 
