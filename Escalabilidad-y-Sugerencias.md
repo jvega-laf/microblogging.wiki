@@ -1,11 +1,11 @@
-🚀 ****Escalabilidad y mejoras futuras****
+# 🚀 Escalabilidad y mejoras futuras
 
-**En la implementación actual:**
+## En la implementación actual:
 
 * Fan-out-on-read.
 * Timeline se construye leyendo los tweets de los usuarios seguidos.
 
-**Recomendaciones para escalar:**
+## Recomendaciones para escalar:
 
 1. **Separar lectura de escritura**
 
