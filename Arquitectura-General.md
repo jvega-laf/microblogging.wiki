@@ -1,28 +1,28 @@
-🏥 Arquitectura General
+🏥 ****Arquitectura General****
 
-Estilo
+**Estilo**
 
 Basado en Clean Architecture con separación clara de responsabilidades.
 
-Capas del sistema
+**Capas del sistema**
 
-Domain: Entidades y reglas de negocio.
+* Domain: Entidades y reglas de negocio.
 
-Application: Casos de uso y coordinación.
+* Application: Casos de uso y coordinación.
 
-Infrastructure: Acceso a datos.
+* Infrastructure: Acceso a datos.
 
-Api: Punto de entrada HTTP.
+* Api: Punto de entrada HTTP.
 
-Otros: Validators, Contracts, Abstractions.
+* Otros: Validators, Contracts, Abstractions.
 
-Frontend
+**Frontend**
 
 El frontend está implementado en Microblogging.Web y utiliza:
 
-Vite como bundler.
+* Vite como bundler.
 
-JavaScript/TypeScript (configurado para ambos).
+* JavaScript/TypeScript (configurado para ambos).
 
-nginx + Docker para el despliegue.
+* nginx + Docker para el despliegue.
 
