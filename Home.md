@@ -21,3 +21,5 @@ Este proyecto es una implementación simplificada de una red social tipo Twitter
 * [[Endpoints REST]]
 * [[Escalabilidad y Sugerencias]]
 * [[Guía de Desarrollo]]
+
+👉 [Ver detalle de la arquitectura en ARCHITECTURE.md](https://github.com/jvega-laf/microblogging/blob/main/ARCHITECTURE.md)
